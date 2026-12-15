@@ -201,6 +201,7 @@ normalize_phone("+62 812-3456-7890")  # '081234567890'
 ### Open learning repos
 
 - [ml-algo](https://github.com/imam-db/ml-algo): machine learning algorithms from scratch in NumPy, in English & Bahasa Indonesia
+- [sql-patterns](https://github.com/imam-db/sql-patterns): ten SQL interview patterns with 129 worked LeetCode and DataLemur solutions
 - [31-days-may-sql](https://github.com/imam-db/31-days-may-sql): one SQL problem a day for May 2026
 
 ### Tools I reach for

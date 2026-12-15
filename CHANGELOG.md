@@ -4,6 +4,7 @@ README profil GitHub `imam-db`. Yang terbaru di atas.
 
 | Tanggal | Perubahan |
 | --- | --- |
+| 2026-12-15 | sql-patterns ditambahkan ke "Open learning repos" |
 | 2026-12-15 | Avatar "jam data" dari data commit asli |
 | 2026-12-15 | Bagian "Open source" dengan library indoparse |
 | 2026-12-15 | Kalender kontribusi dengan animasi ular |
@@ -11,6 +12,11 @@ README profil GitHub `imam-db`. Yang terbaru di atas.
 | 2026-12-15 | Chart "By the numbers" yang digambar ulang setiap hari dari laptop |
 | 2026-12-15 | README visual: banner beranimasi, galeri karya, rincian yang bisa dibuka |
 | 2026-12-15 | README profil pertama |
+
+## 2026-12-15: sql-patterns
+
+### Ditambah
+- Tautan ke [sql-patterns](https://github.com/imam-db/sql-patterns) di bagian "Open learning repos". Repo ini menggantikan `leetcode_puzzle` dan `datalemur-solutions`, yang sekarang private.
 
 ## 2026-12-15: avatar jam data
 
