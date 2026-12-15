@@ -4,12 +4,20 @@ README profil GitHub `imam-db`. Yang terbaru di atas.
 
 | Tanggal | Perubahan |
 | --- | --- |
+| 2026-12-15 | Avatar "jam data" dari data commit asli |
 | 2026-12-15 | Bagian "Open source" dengan library indoparse |
 | 2026-12-15 | Kalender kontribusi dengan animasi ular |
 | 2026-12-15 | Chart jam commit dan porsi bahasa ikut menghitung repo private |
 | 2026-12-15 | Chart "By the numbers" yang digambar ulang setiap hari dari laptop |
 | 2026-12-15 | README visual: banner beranimasi, galeri karya, rincian yang bisa dibuka |
 | 2026-12-15 | README profil pertama |
+
+## 2026-12-15: avatar jam data
+
+### Ditambah
+- `assets/avatar/avatar.png` (1000×1000) dan `avatar.svg`: foto profil berupa jam 24 jam dengan 7 cincin hari (Senin di dalam, Minggu di luar), diwarnai dari jumlah commit setahun terakhir (termasuk repo private, hanya total), dengan "v." di tengah.
+- `scripts/make_avatar.py`: membuat ulang avatar dari `assets/charts/hours-dark.svg`. Jalankan `python scripts/make_avatar.py assets/charts/hours-dark.svg assets/avatar`, lalu render `avatar.html` ke PNG 1000×1000 (misalnya screenshot headless Edge).
+- Avatar tidak diperbarui otomatis: GitHub tidak menyediakan API untuk mengganti foto profil, jadi upload dilakukan manual di github.com/settings/profile.
 
 ## 2026-12-15: bagian Open source
 
