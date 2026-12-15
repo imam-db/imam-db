@@ -1,6 +1,7 @@
 # Redraw the profile charts and push them when they changed.
 # Run daily by the Windows Task Scheduler task "imam-db profile charts" (see CHANGELOG.md).
-# Uses the token of the GitHub CLI (gh auth login) and counts public repos only.
+# Uses the token of the GitHub CLI (gh auth login). Counts private repos too (INCLUDE_PRIVATE);
+# only totals reach the SVGs, never repo names or commit messages.
 
 $ErrorActionPreference = 'Continue'
 $repo = Split-Path -Parent $PSScriptRoot
@@ -20,6 +21,8 @@ if (-not $env:GH_TOKEN) { Write-Log 'ERROR no token from gh auth token'; exit 1 
 # Python on Windows may not trust GitHub's certificate chain; Git's bundle does.
 $ca = 'C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt'
 if (Test-Path $ca) { $env:SSL_CERT_FILE = $ca }
+
+$env:INCLUDE_PRIVATE = '1'
 
 $output = python -I scripts/render_charts.py | Out-String
 if ($LASTEXITCODE -ne 0) { Write-Log "ERROR render_charts.py failed: $output"; exit 1 }

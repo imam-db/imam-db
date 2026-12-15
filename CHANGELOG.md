@@ -4,9 +4,16 @@ README profil GitHub `imam-db`. Yang terbaru di atas.
 
 | Tanggal | Perubahan |
 | --- | --- |
+| 2026-12-15 | Chart jam commit dan porsi bahasa ikut menghitung repo private |
 | 2026-12-15 | Chart "By the numbers" yang digambar ulang setiap hari dari laptop |
 | 2026-12-15 | README visual: banner beranimasi, galeri karya, rincian yang bisa dibuka |
 | 2026-12-15 | README profil pertama |
+
+## 2026-12-15: repo private ikut dihitung
+
+### Diubah
+- `scripts/update-charts.ps1` menyalakan `INCLUDE_PRIVATE=1`, jadi chart jam commit dan porsi bahasa ikut menghitung repo private milik sendiri. Yang masuk ke SVG tetap hanya total, tanpa nama repo atau isi commit.
+- Chart kontribusi per minggu memang sudah termasuk kontribusi private sejak awal, karena pengaturan "Private contributions" di profil GitHub aktif.
 
 ## 2026-12-15: chart "By the numbers"
 

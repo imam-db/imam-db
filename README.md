@@ -175,13 +175,13 @@ Click a picture to open the live site, or **▸ more** for the details.
     <td width="50%" valign="top">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg">
-        <img alt="Bar chart of the share of code per language across my public repos." src="assets/charts/languages-light.svg" width="100%">
+        <img alt="Bar chart of the share of code per language across my repos." src="assets/charts/languages-light.svg" width="100%">
       </picture>
     </td>
   </tr>
 </table>
 
-<sub>Redrawn daily by <a href="scripts/render_charts.py">a small Python script</a> from the GitHub API. Public repos only.</sub>
+<sub>Redrawn daily by <a href="scripts/render_charts.py">a small Python script</a> from the GitHub API. Private repos count too, as totals only.</sub>
 
 ### Open learning repos
 
