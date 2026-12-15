@@ -157,6 +157,16 @@ Click a picture to open the live site, or **▸ more** for the details.
 
 <p align="center">More on <a href="https://vvizh.com"><b>vvizh.com</b></a> →</p>
 
+### Open source
+
+**[indoparse](https://github.com/imam-db/indoparse)**: a small Python library that reads messy Indonesian data, the rules behind Excel Validator. Pure functions, no dependencies.
+
+```python
+parse_rupiah("Rp7,5 jt")              # 7500000
+parse_date("Rabu, 15 Mei 96")         # date(1996, 5, 15)
+normalize_phone("+62 812-3456-7890")  # '081234567890'
+```
+
 ### By the numbers
 
 <picture>

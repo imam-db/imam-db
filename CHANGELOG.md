@@ -4,11 +4,17 @@ README profil GitHub `imam-db`. Yang terbaru di atas.
 
 | Tanggal | Perubahan |
 | --- | --- |
+| 2026-12-15 | Bagian "Open source" dengan library indoparse |
 | 2026-12-15 | Kalender kontribusi dengan animasi ular |
 | 2026-12-15 | Chart jam commit dan porsi bahasa ikut menghitung repo private |
 | 2026-12-15 | Chart "By the numbers" yang digambar ulang setiap hari dari laptop |
 | 2026-12-15 | README visual: banner beranimasi, galeri karya, rincian yang bisa dibuka |
 | 2026-12-15 | README profil pertama |
+
+## 2026-12-15: bagian Open source
+
+### Ditambah
+- Bagian "Open source" di antara "More work" dan "By the numbers": [indoparse](https://github.com/imam-db/indoparse), library Python untuk membaca data Indonesia yang berantakan, dengan tiga baris contoh. Belum menyebut `pip install` karena paketnya belum terbit di PyPI.
 
 ## 2026-12-15: animasi ular
 
