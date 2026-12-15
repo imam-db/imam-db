@@ -12,18 +12,19 @@
     .accent { fill: #0E8A4A; }
     .line { fill: none; stroke: #0E8A4A; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
             stroke-dasharray: 620; stroke-dashoffset: 620; animation: draw 2.4s ease-out .4s forwards; }
-    .area { fill: #0E8A4A; fill-opacity: 0; animation: fadein 1s ease-out 2.4s forwards; }
+    .area { fill: #0E8A4A; fill-opacity: 0; animation: areain 1s ease-out 2.4s forwards; }
     .dot { fill: #0E8A4A; opacity: 0; animation: pop .4s ease-out forwards; }
     .d1 { animation-delay: .8s; } .d2 { animation-delay: 1.3s; } .d3 { animation-delay: 1.8s; } .d4 { animation-delay: 2.5s; }
     .p1, .p2 { opacity: 0; }
     .p1 { animation: swap 8s ease-in-out infinite; }
     .p2 { animation: swap 8s ease-in-out 4s infinite; }
     .cursor { animation: blink 1s steps(1) infinite; }
-    .fade { opacity: 0; animation: fadein .8s ease-out forwards; }
+    .fade { opacity: 0; animation: show .8s ease-out forwards; }
     .f1 { animation-delay: .1s; } .f2 { animation-delay: .3s; } .f3 { animation-delay: .6s; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
     @keyframes pop { to { opacity: 1; } }
-    @keyframes fadein { to { opacity: 1; fill-opacity: .08; } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes areain { to { fill-opacity: .08; } }
     @keyframes blink { 50% { opacity: 0; } }
     @keyframes swap { 0% { opacity: 0; } 6%, 44% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
