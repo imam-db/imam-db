@@ -1,5 +1,5 @@
 # Redraw the profile charts and push them when they changed.
-# Run daily by the Windows Task Scheduler task "imam-db profile charts" (see CHANGELOG.md).
+# Manual fallback. The daily run is now the GitHub Actions workflow .github/workflows/charts.yml.
 # Uses the token of the GitHub CLI (gh auth login). Counts private repos too (INCLUDE_PRIVATE);
 # only totals reach the SVGs, never repo names or commit messages.
 

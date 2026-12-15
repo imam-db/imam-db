@@ -1,0 +1,40 @@
+name: Update profile charts
+
+on:
+  schedule:
+    - cron: "0 2 * * *"   # 09:00 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: charts
+  cancel-in-progress: false
+
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Redraw charts
+        env:
+          # Fine-grained token with read-only access to all repos, so private repos count (as totals only).
+          # Without it the charts fall back to public repos.
+          GH_TOKEN: ${{ secrets.CHARTS_TOKEN || github.token }}
+          INCLUDE_PRIVATE: ${{ secrets.CHARTS_TOKEN != '' && '1' || '0' }}
+        run: python -I scripts/render_charts.py
+
+      - name: Commit if changed
+        run: |
+          git add assets/charts
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile charts"
+          git push

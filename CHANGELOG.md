@@ -4,6 +4,7 @@ README profil GitHub `imam-db`. Yang terbaru di atas.
 
 | Tanggal | Perubahan |
 | --- | --- |
+| 2026-12-15 | Chart diperbarui oleh GitHub Actions, bukan lagi Task Scheduler di laptop |
 | 2026-12-15 | sql-patterns ditambahkan ke "Open learning repos" |
 | 2026-12-15 | Avatar "jam data" dari data commit asli |
 | 2026-12-15 | Bagian "Open source" dengan library indoparse |
@@ -12,6 +13,14 @@ README profil GitHub `imam-db`. Yang terbaru di atas.
 | 2026-12-15 | Chart "By the numbers" yang digambar ulang setiap hari dari laptop |
 | 2026-12-15 | README visual: banner beranimasi, galeri karya, rincian yang bisa dibuka |
 | 2026-12-15 | README profil pertama |
+
+## 2026-12-15: chart lewat GitHub Actions
+
+### Diubah
+- Pembaruan chart harian pindah ke workflow `.github/workflows/charts.yml` (setiap hari pukul 09.00 WIB, bisa juga dijalankan manual dari tab Actions). Repo ini publik, jadi menit Actions-nya gratis dan tidak terkena kuota akun.
+- Untuk menghitung repo private, workflow memakai secret `CHARTS_TOKEN`, yaitu fine-grained token dengan akses baca saja ke semua repo. Tanpa secret itu, chart hanya menghitung repo publik.
+- Task Scheduler Windows `imam-db profile charts` dimatikan. `scripts/update-charts.ps1` tetap ada sebagai cara manual.
+- GitHub bisa menonaktifkan workflow terjadwal di repo publik yang 60 hari tanpa aktivitas. Kalau itu terjadi, aktifkan lagi dari tab Actions.
 
 ## 2026-12-15: sql-patterns
 
