@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" role="img" aria-label="Contributions per week, last 52 weeks">
+  <title>Contributions per week, last 52 weeks</title>
+  <style>
+    .fg { fill: #E8E8E8; } .muted { fill: #8A8A8A; } .accent { fill: #39FF8F; }
+    .mono { font-family: 'DM Mono', SFMono-Regular, Consolas, 'Courier New', monospace; } .serif { font-family: 'DM Serif Display', Georgia, 'Times New Roman', serif; }
+    .rule { stroke: #8A8A8A; stroke-opacity: .25; }
+    .draw { stroke-dasharray: 2400; animation: draw 2.2s ease-out .2s backwards; }
+    .rise { animation: rise .6s ease-out backwards; }
+    @keyframes draw { from { stroke-dashoffset: 2400; } to { stroke-dashoffset: 0; } }
+    @keyframes rise { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .draw, .rise { animation: none; } }
+  </style>
+  <rect width="860" height="260" rx="12" fill="#060D0A"/>
+  <text class="serif fg" x="48" y="38" font-size="24">Contributions per week</text>
+  <text class="mono muted" x="48" y="60" font-size="12">last 52 weeks · 5,279 contributions · peak 621 in one week</text>
+  <line class="rule" x1="48" x2="836" y1="224.0" y2="224.0"/>
+  <text class="mono muted" x="40" y="228.0" font-size="11" text-anchor="end">0</text>
+  <line class="rule" x1="48" x2="836" y1="154.0" y2="154.0"/>
+  <text class="mono muted" x="40" y="158.0" font-size="11" text-anchor="end">310</text>
+  <line class="rule" x1="48" x2="836" y1="84.0" y2="84.0"/>
+  <text class="mono muted" x="40" y="88.0" font-size="11" text-anchor="end">621</text>
+  <text class="mono muted" x="78.9" y="246" font-size="11">Jan</text>
+  <text class="mono muted" x="140.7" y="246" font-size="11">Feb</text>
+  <text class="mono muted" x="202.5" y="246" font-size="11">Mar</text>
+  <text class="mono muted" x="279.8" y="246" font-size="11">Apr</text>
+  <text class="mono muted" x="341.6" y="246" font-size="11">May</text>
+  <text class="mono muted" x="418.8" y="246" font-size="11">Jun</text>
+  <text class="mono muted" x="480.6" y="246" font-size="11">Jul</text>
+  <text class="mono muted" x="542.4" y="246" font-size="11">Aug</text>
+  <text class="mono muted" x="619.7" y="246" font-size="11">Sep</text>
+  <text class="mono muted" x="681.5" y="246" font-size="11">Oct</text>
+  <text class="mono muted" x="743.3" y="246" font-size="11">Nov</text>
+  <text class="mono muted" x="820.5" y="246" font-size="11">Dec</text>
+  <path class="rise" d="M48.0 223.3 L63.5 223.1 L78.9 223.5 L94.4 224.0 L109.8 223.1 L125.3 216.6 L140.7 199.7 L156.2 204.6 L171.6 207.1 L187.1 214.1 L202.5 214.8 L218.0 212.1 L233.4 218.4 L248.9 222.2 L264.3 221.1 L279.8 219.0 L295.2 217.5 L310.7 215.9 L326.1 215.9 L341.6 215.7 L357.0 222.4 L372.5 224.0 L387.9 223.3 L403.4 220.2 L418.8 214.1 L434.3 221.7 L449.7 217.9 L465.2 213.0 L480.6 207.5 L496.1 213.2 L511.5 185.4 L527.0 207.1 L542.4 208.7 L557.9 218.8 L573.3 215.7 L588.8 208.0 L604.2 217.2 L619.7 216.6 L635.1 219.0 L650.6 219.5 L666.0 224.0 L681.5 212.7 L696.9 198.1 L712.4 162.9 L727.8 114.7 L743.3 156.1 L758.7 196.0 L774.2 153.2 L789.6 92.3 L805.1 84.0 L820.5 129.8 L836.0 109.2 L836.0 224 L48.0 224 Z" fill="#39FF8F" fill-opacity=".1" style="animation-delay:1.4s"/>
+  <path class="draw" d="M48.0 223.3 L63.5 223.1 L78.9 223.5 L94.4 224.0 L109.8 223.1 L125.3 216.6 L140.7 199.7 L156.2 204.6 L171.6 207.1 L187.1 214.1 L202.5 214.8 L218.0 212.1 L233.4 218.4 L248.9 222.2 L264.3 221.1 L279.8 219.0 L295.2 217.5 L310.7 215.9 L326.1 215.9 L341.6 215.7 L357.0 222.4 L372.5 224.0 L387.9 223.3 L403.4 220.2 L418.8 214.1 L434.3 221.7 L449.7 217.9 L465.2 213.0 L480.6 207.5 L496.1 213.2 L511.5 185.4 L527.0 207.1 L542.4 208.7 L557.9 218.8 L573.3 215.7 L588.8 208.0 L604.2 217.2 L619.7 216.6 L635.1 219.0 L650.6 219.5 L666.0 224.0 L681.5 212.7 L696.9 198.1 L712.4 162.9 L727.8 114.7 L743.3 156.1 L758.7 196.0 L774.2 153.2 L789.6 92.3 L805.1 84.0 L820.5 129.8 L836.0 109.2" fill="none" stroke="#39FF8F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle class="rise accent" cx="805.1" cy="84.0" r="5" style="animation-delay:2.2s"/>
+  <text class="mono fg rise" x="795.1" y="88.0" font-size="12" text-anchor="end" style="animation-delay:2.3s">week of 29 Nov</text>
+
+</svg>

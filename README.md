@@ -157,6 +157,32 @@ Click a picture to open the live site, or **▸ more** for the details.
 
 <p align="center">More on <a href="https://vvizh.com"><b>vvizh.com</b></a> →</p>
 
+### By the numbers
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/contributions-dark.svg">
+  <img alt="Line chart of my GitHub contributions per week over the last 52 weeks." src="assets/charts/contributions-light.svg" width="100%">
+</picture>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/charts/hours-dark.svg">
+        <img alt="Heatmap of my commits by weekday and hour over the last 12 months." src="assets/charts/hours-light.svg" width="100%">
+      </picture>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/charts/languages-dark.svg">
+        <img alt="Bar chart of the share of code per language across my public repos." src="assets/charts/languages-light.svg" width="100%">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<sub>Redrawn daily by <a href="scripts/render_charts.py">a small Python script</a> from the GitHub API. Public repos only.</sub>
+
 ### Open learning repos
 
 - [ml-algo](https://github.com/imam-db/ml-algo): machine learning algorithms from scratch in NumPy, in English & Bahasa Indonesia

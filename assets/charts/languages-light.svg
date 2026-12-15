@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260" role="img" aria-label="Language mix across repos">
+  <title>Language mix across repos</title>
+  <style>
+    .fg { fill: #0B1410; } .muted { fill: #5F5E5A; } .accent { fill: #0E8A4A; }
+    .mono { font-family: 'DM Mono', SFMono-Regular, Consolas, 'Courier New', monospace; } .serif { font-family: 'DM Serif Display', Georgia, 'Times New Roman', serif; }
+    .rule { stroke: #5F5E5A; stroke-opacity: .25; }
+    .draw { stroke-dasharray: 2400; animation: draw 2.2s ease-out .2s backwards; }
+    .rise { animation: rise .6s ease-out backwards; }
+    @keyframes draw { from { stroke-dashoffset: 2400; } to { stroke-dashoffset: 0; } }
+    @keyframes rise { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .draw, .rise { animation: none; } }
+  </style>
+  <rect width="420" height="260" rx="12" fill="#F6F7F3"/>
+  <text class="serif fg" x="16" y="38" font-size="24">Language mix</text>
+  <text class="mono muted" x="16" y="60" font-size="12">share of code across 39 repos</text>
+  <text class="mono fg" x="16" y="96" font-size="12">Python</text>
+  <rect class="rise" x="130" y="85" width="230.0" height="14" rx="2" fill="#0E8A4A" fill-opacity="1.00" style="animation-delay:0.00s"/>
+  <text class="mono muted" x="368.0" y="96" font-size="11">71%</text>
+  <text class="mono fg" x="16" y="120" font-size="12">HTML</text>
+  <rect class="rise" x="130" y="109" width="65.2" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.88" style="animation-delay:0.12s"/>
+  <text class="mono muted" x="203.2" y="120" font-size="11">20%</text>
+  <text class="mono fg" x="16" y="144" font-size="12">JavaScript</text>
+  <rect class="rise" x="130" y="133" width="9.9" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.76" style="animation-delay:0.24s"/>
+  <text class="mono muted" x="147.9" y="144" font-size="11">3%</text>
+  <text class="mono fg" x="16" y="168" font-size="12">Go</text>
+  <rect class="rise" x="130" y="157" width="8.9" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.64" style="animation-delay:0.36s"/>
+  <text class="mono muted" x="146.9" y="168" font-size="11">3%</text>
+  <text class="mono fg" x="16" y="192" font-size="12">CSS</text>
+  <rect class="rise" x="130" y="181" width="4.5" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.52" style="animation-delay:0.48s"/>
+  <text class="mono muted" x="142.5" y="192" font-size="11">1%</text>
+  <text class="mono fg" x="16" y="216" font-size="12">TypeScript</text>
+  <rect class="rise" x="130" y="205" width="3.8" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.40" style="animation-delay:0.60s"/>
+  <text class="mono muted" x="141.8" y="216" font-size="11">1%</text>
+  <text class="mono fg" x="16" y="240" font-size="12">Other</text>
+  <rect class="rise" x="130" y="229" width="2.0" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.35" style="animation-delay:0.72s"/>
+  <text class="mono muted" x="140.0" y="240" font-size="11">1%</text>
+
+</svg>
