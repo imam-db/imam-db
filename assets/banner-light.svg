@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Imam Hambali / vvizh.</title>
+  <desc id="d">Problem solver. I build things that make work easier, and data easier to understand.</desc>
+  <style>
+    .bg { fill: #F6F7F3; }
+    .grid { stroke: #0E8A4A; stroke-opacity: .10; }
+    .mono { font-family: "DM Mono", "SFMono-Regular", Consolas, "Courier New", monospace; }
+    .serif { font-family: "DM Serif Display", Georgia, "Times New Roman", serif; }
+    .sans { font-family: "DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .muted { fill: #5F5E5A; }
+    .body { fill: #0B1410; }
+    .accent { fill: #0E8A4A; }
+    .line { fill: none; stroke: #0E8A4A; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;
+            stroke-dasharray: 620; stroke-dashoffset: 620; animation: draw 2.4s ease-out .4s forwards; }
+    .area { fill: #0E8A4A; fill-opacity: 0; animation: fadein 1s ease-out 2.4s forwards; }
+    .dot { fill: #0E8A4A; opacity: 0; animation: pop .4s ease-out forwards; }
+    .d1 { animation-delay: .8s; } .d2 { animation-delay: 1.3s; } .d3 { animation-delay: 1.8s; } .d4 { animation-delay: 2.5s; }
+    .p1, .p2 { opacity: 0; }
+    .p1 { animation: swap 8s ease-in-out infinite; }
+    .p2 { animation: swap 8s ease-in-out 4s infinite; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .fade { opacity: 0; animation: fadein .8s ease-out forwards; }
+    .f1 { animation-delay: .1s; } .f2 { animation-delay: .3s; } .f3 { animation-delay: .6s; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes pop { to { opacity: 1; } }
+    @keyframes fadein { to { opacity: 1; fill-opacity: .08; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes swap { 0% { opacity: 0; } 6%, 44% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .line { animation: none; stroke-dashoffset: 0; }
+      .area, .dot, .fade { animation: none; opacity: 1; }
+      .area { fill-opacity: .08; }
+      .p1 { animation: none; opacity: 1; } .p2 { animation: none; opacity: 0; }
+      .cursor { animation: none; }
+    }
+  </style>
+
+  <rect class="bg" width="1200" height="320" rx="16"/>
+  <g class="grid">
+    <path d="M760 60 V280 M840 60 V280 M920 60 V280 M1000 60 V280 M1080 60 V280"/>
+    <path d="M760 100 H1140 M760 160 H1140 M760 220 H1140 M760 280 H1140"/>
+  </g>
+
+  <text class="mono muted fade f1" x="64" y="76" font-size="18">Imam Hambali <tspan class="accent">/</tspan> <tspan class="body">vvizh.</tspan></text>
+  <text class="serif body fade f2" x="64" y="146" font-size="64">Problem solver.</text>
+
+  <text class="sans muted fade f3" x="64" y="200" font-size="26">I build things that make</text>
+  <g class="sans" font-size="26">
+    <text class="p1 accent" x="64" y="240">work easier.</text>
+    <text class="p2 accent" x="64" y="240">data easier to understand.</text>
+  </g>
+
+  <text class="mono muted fade f3" x="64" y="290" font-size="16">tools · data · learning sites  —  <tspan class="body">vvizh.com</tspan><tspan class="accent cursor"> ▍</tspan></text>
+
+  <path class="area" d="M780 250 L860 210 L940 228 L1020 150 L1120 96 L1120 280 L780 280 Z"/>
+  <path class="line" d="M780 250 L860 210 L940 228 L1020 150 L1120 96"/>
+  <circle class="dot d1" cx="860" cy="210" r="6"/>
+  <circle class="dot d2" cx="940" cy="228" r="6"/>
+  <circle class="dot d3" cx="1020" cy="150" r="6"/>
+  <circle class="dot d4" cx="1120" cy="96" r="8"/>
+</svg>
