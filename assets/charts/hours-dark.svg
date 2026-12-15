@@ -12,7 +12,7 @@
   </style>
   <rect width="420" height="260" rx="12" fill="#060D0A"/>
   <text class="serif fg" x="16" y="38" font-size="24">When I code</text>
-  <text class="mono muted" x="16" y="60" font-size="12">4,317 commits by weekday and hour (WIB), last 12 months</text>
+  <text class="mono muted" x="16" y="60" font-size="12">4,318 commits by weekday and hour (WIB), last 12 months</text>
   <text class="mono muted" x="36" y="93" font-size="10" text-anchor="end">Mon</text>
   <rect class="rise" x="44" y="82" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.77" style="animation-delay:0.00s"/>
   <rect class="rise" x="59" y="82" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.57" style="animation-delay:0.04s"/>
@@ -58,7 +58,7 @@
   <rect class="rise" x="284" y="97" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.63" style="animation-delay:0.68s"/>
   <rect class="rise" x="299" y="97" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.46" style="animation-delay:0.72s"/>
   <rect class="rise" x="314" y="97" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.37" style="animation-delay:0.76s"/>
-  <rect class="rise" x="329" y="97" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.74" style="animation-delay:0.80s"/>
+  <rect class="rise" x="329" y="97" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.75" style="animation-delay:0.80s"/>
   <rect class="rise" x="344" y="97" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.41" style="animation-delay:0.85s"/>
   <rect class="rise" x="359" y="97" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.52" style="animation-delay:0.89s"/>
   <rect class="rise" x="374" y="97" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.58" style="animation-delay:0.93s"/>

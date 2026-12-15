@@ -4,10 +4,18 @@ README profil GitHub `imam-db`. Yang terbaru di atas.
 
 | Tanggal | Perubahan |
 | --- | --- |
+| 2026-12-15 | Kalender kontribusi dengan animasi ular |
 | 2026-12-15 | Chart jam commit dan porsi bahasa ikut menghitung repo private |
 | 2026-12-15 | Chart "By the numbers" yang digambar ulang setiap hari dari laptop |
 | 2026-12-15 | README visual: banner beranimasi, galeri karya, rincian yang bisa dibuka |
 | 2026-12-15 | README profil pertama |
+
+## 2026-12-15: animasi ular
+
+### Ditambah
+- Chart `assets/charts/snake-*.svg`: kalender kontribusi setahun (satu kotak per hari) dengan ular yang merayap dan memakan setiap hari yang ada kontribusinya, lalu mengulang.
+- Dibuat sendiri di `render_charts.py` dengan animasi SMIL (`animateMotion`), bukan Platane/snk, supaya tidak butuh GitHub Actions dan warnanya mengikuti gaya vvizh. Rutenya rakus: selalu menuju hari aktif terdekat yang belum dimakan.
+- Bila pengunjung memilih "kurangi gerakan", ular disembunyikan dan kalender tampil diam.
 
 ## 2026-12-15: repo private ikut dihitung
 

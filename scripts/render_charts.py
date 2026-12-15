@@ -2,6 +2,7 @@
 """Draw the profile charts as SVG, in a dark and a light version.
 
 A  contributions per week, last 52 weeks   (GraphQL contribution calendar)
+S  the same calendar as squares, with a snake that eats the active days
 B  commits by weekday and hour              (commits in the owner's repos, last 12 months)
 C  language mix                             (bytes of code per language across the owner's repos)
 
@@ -76,14 +77,23 @@ def owned_repos():
             and (INCLUDE_PRIVATE or not r["private"])]
 
 
-def weekly_contributions():
+LEVELS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
+
+
+def contribution_calendar():
+    """Weeks of days, as GitHub draws them: [(first day, [(date, weekday, count, level 0-4), ...]), ...]."""
     query = """query($login: String!) { user(login: $login) { contributionsCollection {
-      contributionCalendar { weeks { firstDay contributionDays { contributionCount } } } } } }"""
+      contributionCalendar { weeks { firstDay contributionDays { date weekday contributionCount contributionLevel } } } } } }"""
     data, _ = api("https://api.github.com/graphql", {"query": query, "variables": {"login": USER}})
     weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-    rows = [(dt.date.fromisoformat(w["firstDay"]), sum(d["contributionCount"] for d in w["contributionDays"]))
+    return [(dt.date.fromisoformat(w["firstDay"]),
+             [(dt.date.fromisoformat(d["date"]), d["weekday"], d["contributionCount"], LEVELS[d["contributionLevel"]])
+              for d in w["contributionDays"]])
             for w in weeks]
-    return rows[-52:]
+
+
+def weekly_contributions(calendar):
+    return [(first, sum(d[2] for d in days)) for first, days in calendar][-52:]
 
 
 def commit_times(repos):
@@ -232,14 +242,102 @@ def chart_languages(langs, repo_count, theme):
     return svg(W, H, theme, "Language mix across repos", body)
 
 
+def blend(hex_fg, hex_bg, alpha):
+    fg = [int(hex_fg[i:i + 2], 16) for i in (1, 3, 5)]
+    bg = [int(hex_bg[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(f * alpha + b * (1 - alpha)):02x}" for f, b in zip(fg, bg))
+
+
+def snake_route(targets):
+    """greedy walk over the grid: always head for the nearest uneaten active day, one square at a time.
+    Returns the squares visited and, for each eaten day, the step at which the head reaches it."""
+    left = set(targets)
+    pos = (0, 0)
+    route, eaten = [pos], {}
+    if pos in left:
+        left.discard(pos)
+        eaten[pos] = 0
+    while left:
+        goal = min(left, key=lambda c: (abs(c[0] - pos[0]) + abs(c[1] - pos[1]), c))
+        while pos != goal:
+            if pos[0] != goal[0]:
+                pos = (pos[0] + (1 if goal[0] > pos[0] else -1), pos[1])
+            else:
+                pos = (pos[0], pos[1] + (1 if goal[1] > pos[1] else -1))
+            route.append(pos)
+            if pos in left:
+                left.discard(pos)
+                eaten[pos] = len(route) - 1
+    return route, eaten
+
+
+def chart_snake(calendar, theme):
+    t = THEMES[theme]
+    W, H, left, top, cell, size = 860, 236, 44, 84, 15, 12
+    segments = 5
+    days = {(wi, wd): (count, level) for wi, (_, week) in enumerate(calendar) for _, wd, count, level in week}
+    total = sum(c for c, _ in days.values())
+    route, eaten = snake_route([k for k, (_, level) in days.items() if level > 0])
+    moves = max(len(route) - 1, 1)
+    step = max(0.02, min(0.06, 45 / moves))
+    loop = (moves + segments - 1) * step + 2.5
+    empty = blend(t["muted"], t["bg"], 0.07)
+    shade = {0: 0.07, 1: 0.3, 2: 0.55, 3: 0.8, 4: 1}
+
+    body = header(16, "A year of contributions", f"{total:,} contributions · every square is a day · the snake eats the green ones")
+    body += "  <style>@media (prefers-reduced-motion: reduce) { .snake, .bites { display: none; } }</style>\n"
+    seen = set()
+    for wi, (first, _) in enumerate(calendar):
+        if first.day <= 7 and (first.year, first.month) not in seen:
+            seen.add((first.year, first.month))
+            body += f'  <text class="mono muted" x="{left + wi * cell}" y="{top - 8}" font-size="10">{first.strftime("%b")}</text>\n'
+    for wd, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        body += f'  <text class="mono muted" x="{left - 8}" y="{top + wd * cell + 10}" font-size="10" text-anchor="end">{name}</text>\n'
+    for (wi, wd), (count, level) in sorted(days.items()):
+        fill = t["accent"] if level else t["muted"]
+        body += (f'  <rect x="{left + wi * cell}" y="{top + wd * cell}" width="{size}" height="{size}" rx="2" '
+                 f'fill="{fill}" fill-opacity="{shade[level]}"/>\n')
+    body += '  <g class="bites">\n'
+    for (wi, wd), i in sorted(eaten.items(), key=lambda kv: kv[1]):
+        at = i * step / loop
+        body += (f'    <rect x="{left + wi * cell}" y="{top + wd * cell}" width="{size}" height="{size}" rx="2" fill="{empty}" opacity="0">'
+                 f'<animate attributeName="opacity" values="0;1" keyTimes="0;{at:.5f}" calcMode="discrete" dur="{loop:.2f}s" repeatCount="indefinite"/></rect>\n')
+    body += "  </g>\n"
+    # One path through the square centres; straight runs are merged, which keeps the file small.
+    pts = [(left + wi * cell + size / 2, top + wd * cell + size / 2) for wi, wd in route]
+    keep = [pts[0]] + [b for a, b, c in zip(pts, pts[1:], pts[2:])
+                       if (b[0] - a[0], b[1] - a[1]) != (c[0] - b[0], c[1] - b[1])] + [pts[-1]]
+    path = "M" + " L".join(f"{x:g} {y:g}" for x, y in keep)
+    body += '  <g class="snake">\n'
+    for k in reversed(range(segments)):
+        start, end = k * step / loop, (k * step + moves * step) / loop
+        if k == 0:
+            timing = f'keyPoints="0;1;1" keyTimes="0;{end:.5f};1"'
+        else:
+            timing = f'keyPoints="0;0;1;1" keyTimes="0;{start:.5f};{end:.5f};1"'
+        r = size / 2 - (0 if k == 0 else 1)
+        body += (f'    <rect x="{-r}" y="{-r}" width="{2 * r}" height="{2 * r}" rx="3" fill="{t["accent"]}" opacity="{1 - k * 0.15:.2f}">'
+                 f'<animateMotion path="{path}" dur="{loop:.2f}s" repeatCount="indefinite" calcMode="linear" {timing}/></rect>\n')
+    body += "  </g>\n"
+    lx = W - 16 - 5 * 14
+    body += f'  <text class="mono muted" x="{lx - 6}" y="{H - 14}" font-size="10" text-anchor="end">less</text>\n'
+    for k in range(5):
+        fill = t["muted"] if k == 0 else t["accent"]
+        body += f'  <rect x="{lx + k * 14}" y="{H - 24}" width="12" height="12" rx="2" fill="{fill}" fill-opacity="{shade[k]}"/>\n'
+    body += f'  <text class="mono muted" x="{left}" y="{H - 14}" font-size="10">{len(eaten)} active days eaten, {moves:,} squares crawled</text>\n'
+    return svg(W, H, theme, "Contribution calendar with a snake eating the active days", body)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     repos = owned_repos()
-    weeks = weekly_contributions()
+    calendar = contribution_calendar()
+    weeks = weekly_contributions(calendar)
     grid = commit_times(repos)
     langs = language_bytes(repos)
     for theme in THEMES:
         for name, content in (("contributions", chart_weekly(weeks, theme)),
+                              ("snake", chart_snake(calendar, theme)),
                               ("hours", chart_hours(grid, theme)),
                               ("languages", chart_languages(langs, len(repos), theme))):
             with open(os.path.join(OUT, f"{name}-{theme}.svg"), "w", encoding="utf-8", newline="\n") as f:

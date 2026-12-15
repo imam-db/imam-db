@@ -164,6 +164,11 @@ Click a picture to open the live site, or **▸ more** for the details.
   <img alt="Line chart of my GitHub contributions per week over the last 52 weeks." src="assets/charts/contributions-light.svg" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/snake-dark.svg">
+  <img alt="My contribution calendar for the last year, with an animated snake eating every day that has a contribution." src="assets/charts/snake-light.svg" width="100%">
+</picture>
+
 <table>
   <tr>
     <td width="50%" valign="top">
