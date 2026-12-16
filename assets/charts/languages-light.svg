@@ -15,16 +15,16 @@
   <text class="mono muted" x="16" y="60" font-size="12">share of code across 119 repos</text>
   <text class="mono fg" x="16" y="96" font-size="12">HTML</text>
   <rect class="rise" x="130" y="85" width="230.0" height="14" rx="2" fill="#0E8A4A" fill-opacity="1.00" style="animation-delay:0.00s"/>
-  <text class="mono muted" x="368.0" y="96" font-size="11">30%</text>
+  <text class="mono muted" x="368.0" y="96" font-size="11">29%</text>
   <text class="mono fg" x="16" y="120" font-size="12">Python</text>
   <rect class="rise" x="130" y="109" width="189.3" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.88" style="animation-delay:0.12s"/>
   <text class="mono muted" x="327.3" y="120" font-size="11">24%</text>
   <text class="mono fg" x="16" y="144" font-size="12">TypeScript</text>
-  <rect class="rise" x="130" y="133" width="153.1" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.76" style="animation-delay:0.24s"/>
-  <text class="mono muted" x="291.1" y="144" font-size="11">20%</text>
+  <rect class="rise" x="130" y="133" width="153.4" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.76" style="animation-delay:0.24s"/>
+  <text class="mono muted" x="291.4" y="144" font-size="11">20%</text>
   <text class="mono fg" x="16" y="168" font-size="12">JavaScript</text>
-  <rect class="rise" x="130" y="157" width="106.8" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.64" style="animation-delay:0.36s"/>
-  <text class="mono muted" x="244.8" y="168" font-size="11">14%</text>
+  <rect class="rise" x="130" y="157" width="108.2" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.64" style="animation-delay:0.36s"/>
+  <text class="mono muted" x="246.2" y="168" font-size="11">14%</text>
   <text class="mono fg" x="16" y="192" font-size="12">Go</text>
   <rect class="rise" x="130" y="181" width="42.5" height="14" rx="2" fill="#0E8A4A" fill-opacity="0.52" style="animation-delay:0.48s"/>
   <text class="mono muted" x="180.5" y="192" font-size="11">5%</text>
