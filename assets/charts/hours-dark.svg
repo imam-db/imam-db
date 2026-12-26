@@ -12,7 +12,7 @@
   </style>
   <rect width="420" height="260" rx="12" fill="#060D0A"/>
   <text class="serif fg" x="16" y="38" font-size="24">When I code</text>
-  <text class="mono muted" x="16" y="60" font-size="12">5,183 commits by weekday and hour (WIB), last 12 months</text>
+  <text class="mono muted" x="16" y="60" font-size="12">5,260 commits by weekday and hour (WIB), last 12 months</text>
   <text class="mono muted" x="36" y="93" font-size="10" text-anchor="end">Mon</text>
   <rect class="rise" x="44" y="82" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.72" style="animation-delay:0.00s"/>
   <rect class="rise" x="59" y="82" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.54" style="animation-delay:0.04s"/>
@@ -123,20 +123,20 @@
   <rect class="rise" x="134" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.39" style="animation-delay:0.28s"/>
   <rect class="rise" x="149" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.41" style="animation-delay:0.32s"/>
   <rect class="rise" x="164" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.54" style="animation-delay:0.36s"/>
-  <rect class="rise" x="179" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.50" style="animation-delay:0.40s"/>
-  <rect class="rise" x="194" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.60" style="animation-delay:0.44s"/>
-  <rect class="rise" x="209" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.55" style="animation-delay:0.49s"/>
+  <rect class="rise" x="179" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.52" style="animation-delay:0.40s"/>
+  <rect class="rise" x="194" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.62" style="animation-delay:0.44s"/>
+  <rect class="rise" x="209" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.57" style="animation-delay:0.49s"/>
   <rect class="rise" x="224" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.58" style="animation-delay:0.53s"/>
-  <rect class="rise" x="239" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.63" style="animation-delay:0.57s"/>
+  <rect class="rise" x="239" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.65" style="animation-delay:0.57s"/>
   <rect class="rise" x="254" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.84" style="animation-delay:0.61s"/>
-  <rect class="rise" x="269" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.65" style="animation-delay:0.65s"/>
-  <rect class="rise" x="284" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.68" style="animation-delay:0.70s"/>
-  <rect class="rise" x="299" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.75" style="animation-delay:0.74s"/>
-  <rect class="rise" x="314" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.80" style="animation-delay:0.78s"/>
-  <rect class="rise" x="329" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.78" style="animation-delay:0.82s"/>
-  <rect class="rise" x="344" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.93" style="animation-delay:0.86s"/>
-  <rect class="rise" x="359" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.81" style="animation-delay:0.91s"/>
-  <rect class="rise" x="374" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.81" style="animation-delay:0.95s"/>
+  <rect class="rise" x="269" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.75" style="animation-delay:0.65s"/>
+  <rect class="rise" x="284" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.75" style="animation-delay:0.70s"/>
+  <rect class="rise" x="299" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.76" style="animation-delay:0.74s"/>
+  <rect class="rise" x="314" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.84" style="animation-delay:0.78s"/>
+  <rect class="rise" x="329" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.83" style="animation-delay:0.82s"/>
+  <rect class="rise" x="344" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="1.00" style="animation-delay:0.86s"/>
+  <rect class="rise" x="359" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.90" style="animation-delay:0.91s"/>
+  <rect class="rise" x="374" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.88" style="animation-delay:0.95s"/>
   <rect class="rise" x="389" y="142" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.69" style="animation-delay:0.99s"/>
   <text class="mono muted" x="36" y="168" font-size="10" text-anchor="end">Sat</text>
   <rect class="rise" x="44" y="157" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.49" style="animation-delay:0.03s"/>
@@ -144,7 +144,7 @@
   <rect class="rise" x="74" y="157" width="13" height="13" rx="2" fill="#8A8A8A" fill-opacity="0.07" style="animation-delay:0.11s"/>
   <rect class="rise" x="89" y="157" width="13" height="13" rx="2" fill="#8A8A8A" fill-opacity="0.07" style="animation-delay:0.16s"/>
   <rect class="rise" x="104" y="157" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.24" style="animation-delay:0.20s"/>
-  <rect class="rise" x="119" y="157" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.58" style="animation-delay:0.24s"/>
+  <rect class="rise" x="119" y="157" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.59" style="animation-delay:0.24s"/>
   <rect class="rise" x="134" y="157" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.32" style="animation-delay:0.28s"/>
   <rect class="rise" x="149" y="157" width="13" height="13" rx="2" fill="#8A8A8A" fill-opacity="0.07" style="animation-delay:0.32s"/>
   <rect class="rise" x="164" y="157" width="13" height="13" rx="2" fill="#39FF8F" fill-opacity="0.31" style="animation-delay:0.37s"/>
@@ -192,7 +192,7 @@
   <text class="mono muted" x="134" y="201" font-size="10">06:00</text>
   <text class="mono muted" x="224" y="201" font-size="10">12:00</text>
   <text class="mono muted" x="314" y="201" font-size="10">18:00</text>
-  <text class="mono fg" x="44" y="242" font-size="12">most often: <tspan class="accent">Tue 12:00</tspan></text>
+  <text class="mono fg" x="44" y="242" font-size="12">most often: <tspan class="accent">Fri 20:00</tspan></text>
   <text class="mono muted" x="328" y="242" font-size="10" text-anchor="end">less</text>
   <rect x="334" y="232" width="12" height="12" rx="2" fill="#8A8A8A" fill-opacity="0.07"/>
   <rect x="348" y="232" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.3"/>
