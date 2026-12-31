@@ -12,7 +12,7 @@
   </style>
   <rect width="860" height="236" rx="12" fill="#060D0A"/>
   <text class="serif fg" x="16" y="38" font-size="24">A year of contributions</text>
-  <text class="mono muted" x="16" y="60" font-size="12">7,050 contributions · every square is a day · the snake eats the green ones</text>
+  <text class="mono muted" x="16" y="60" font-size="12">7,136 contributions · every square is a day · the snake eats the green ones</text>
   <style>@media (prefers-reduced-motion: reduce) { .snake, .bites { display: none; } }</style>
   <text class="mono muted" x="59" y="76" font-size="10">Jan</text>
   <text class="mono muted" x="119" y="76" font-size="10">Feb</text>
@@ -396,7 +396,8 @@
   <rect x="824" y="84" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.55"/>
   <rect x="824" y="99" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.8"/>
   <rect x="824" y="114" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.55"/>
-  <rect x="824" y="129" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.3"/>
+  <rect x="824" y="129" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.55"/>
+  <rect x="824" y="144" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.3"/>
   <g class="bites">
     <rect x="59" y="114" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.00836" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
     <rect x="44" y="159" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.01952" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
@@ -618,6 +619,7 @@
     <rect x="809" y="144" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.71097" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
     <rect x="809" y="159" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.71375" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
     <rect x="809" y="174" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.71654" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
+    <rect x="824" y="144" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.72491" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
     <rect x="824" y="129" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.72770" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
     <rect x="824" y="114" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.73048" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
     <rect x="824" y="99" width="12" height="12" rx="2" fill="#0f1613" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.73327" calcMode="discrete" dur="21.52s" repeatCount="indefinite"/></rect>
@@ -645,6 +647,6 @@
   <rect x="802" y="212" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.55"/>
   <rect x="816" y="212" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="0.8"/>
   <rect x="830" y="212" width="12" height="12" rx="2" fill="#39FF8F" fill-opacity="1"/>
-  <text class="mono muted" x="44" y="222" font-size="10">233 active days eaten, 313 squares crawled</text>
+  <text class="mono muted" x="44" y="222" font-size="10">234 active days eaten, 313 squares crawled</text>
 
 </svg>
